@@ -54,15 +54,15 @@ try:
         elif loja_selecionada and not status_demanda:
             filtros = ((df['nome_loja'] == loja_selecionada))
             df_filtered = df.loc[filtros]
-            st.table(df_filtered)
+            st.dataframe(df_filtered)
         elif not loja_selecionada and status_demanda:
             filtros = ((df['status_demanda'] == status_demanda))
             df_filtered = df.loc[filtros]
-            st.table(df_filtered)
+            st.dataframe(df_filtered)
         elif loja_selecionada and status_demanda:
             filtros = ((df['nome_loja'] == loja_selecionada) & (df['status_demanda'] == status_demanda))
             df_filtered = df.loc[filtros]
-            st.table(df_filtered)
+            st.dataframe(df_filtered)
         else:
             st.warning('Nenhuma tabela a mostra!')
     else:
