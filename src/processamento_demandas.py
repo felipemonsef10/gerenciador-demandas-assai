@@ -62,7 +62,7 @@ def salvar_demandas(df: pd.DataFrame, path: str | Path) -> None:
 
 @st.cache_data
 def fluxo_busca_demandas(url: str, token: str, path: str | Path):
-    pages = ['1', '2']
+    pages = ['1', '2', '3', '4']
     lista_pagina_demandas = []
     for page in pages:
         status_busca_demandas, dados_demandas = buscar_demandas(url, token, page)
