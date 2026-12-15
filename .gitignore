@@ -12,3 +12,6 @@ wheels/
 
 # Testes
 app_teste.py
+
+# Dados gerados pela aplicação
+data/
